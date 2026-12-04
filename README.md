@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**will-nex-dv/will-nex-dv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# WILL NEX
 
-Here are some ideas to get you started:
+### Software Engineering | Backend Development | Data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building practical software solutions with a focus on backend development, databases, and automation.
+
+I'm a Computer Systems Engineering student interested in software architecture, reliable systems, and solving real-world problems through technology.
+
+### Technical Interests
+
+- Backend development with C# and .NET
+- Database design and SQL
+- Python and data processing
+- REST API development
+- Software architecture and automation
+
+### Current Focus
+
+Strengthening my software engineering foundations through practical projects, clean code, testing, and modern development workflows.
+
+### Projects
+
+Selected projects and technical documentation will be published here as they reach a presentable state.
+
+### Technologies
+
+C# · .NET · Python · Java · SQL · Git
+
+---
+
+*Building with purpose. Learning through engineering.*
