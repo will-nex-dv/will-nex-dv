@@ -1,32 +1,27 @@
-
 # WILL NEX
 
-### Software Engineering | Backend Development | Data
+**Software Development | C# / .NET**
 
-Building practical software solutions with a focus on backend development, databases, and automation.
+Building practical software solutions with a focus on backend development, databases, and software quality.
 
-I'm a Computer Systems Engineering student interested in software architecture, reliable systems, and solving real-world problems through technology.
+## About
 
-### Technical Interests
+I'm a Computer Systems Engineering student focused on software development, particularly backend engineering with C# and .NET.
 
-- Backend development with C# and .NET
-- Database design and SQL
-- Python and data processing
-- REST API development
-- Software architecture and automation
+I'm building practical projects to strengthen my foundations in software architecture, database design, testing, and secure development.
 
-### Current Focus
+## Areas of Interest
 
-Strengthening my software engineering foundations through practical projects, clean code, testing, and modern development workflows.
+- Backend Development
+- Database Design
+- Software Architecture
+- Application Security
+- Software Testing
 
-### Projects
+## Current Focus
 
-Selected projects and technical documentation will be published here as they reach a presentable state.
+Building well-structured software projects, strengthening backend engineering skills, and learning secure software development practices.
 
-### Technologies
+## Technologies
 
-C# · .NET · Python · Java · SQL · Git
-
----
-
-*Building with purpose. Learning through engineering.*
+**C# · .NET · SQL · Git**
